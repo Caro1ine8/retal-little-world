@@ -1,0 +1,6 @@
+{
+  "name": "Retal's Little World",
+  "description": "An interactive 2D storybook birthday adventure created for Retal, featuring seven enchanting stages, keepsake tools, and a final birthday surprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
