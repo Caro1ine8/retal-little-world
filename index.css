@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+:root {
+  --sky-blue: #95D2EC;
+  --deep-purple: #4E2A84;
+  --soft-pink: #F8C8D0;
+  --lilac: #CFA8FF;
+  --pearl-ivory: #FDFBFE;
+  --pearl-cream: #FFF9FC;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Tajawal', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f3ecfc;
+    color: var(--deep-purple);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-storybook {
+  font-family: 'Cormorant Garamond', 'Amiri', Georgia, serif;
+}
+
+.font-ui {
+  font-family: 'Tajawal', sans-serif;
+}
+
+/* Delicate Storybook Lace Border Frame */
+.lace-frame {
+  position: relative;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 18px 45px rgba(78, 42, 132, 0.14),
+    inset 0 0 0 6px rgba(248, 200, 208, 0.42),
+    inset 0 0 0 8px rgba(255, 255, 255, 0.85);
+}
+
+.lace-scallop {
+  background-image:
+    radial-gradient(circle at 12px 0px, rgba(255, 255, 255, 0.92) 9px, transparent 10px),
+    radial-gradient(circle at 12px 0px, rgba(207, 168, 255, 0.45) 11px, transparent 12px);
+  background-size: 24px 14px;
+  background-repeat: repeat-x;
+}
+
+.pearl-border-dots {
+  background-image: radial-gradient(circle, #ffffff 35%, rgba(248, 200, 208, 0.85) 60%, transparent 70%);
+  background-size: 16px 16px;
+}
+
+/* Animations - Compositor Only (transform & opacity) */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-9px) translateX(4px);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes twinkleSoft {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.88) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(12deg);
+  }
+}
+
+@keyframes flutterWings {
+  0%, 100% {
+    transform: scaleX(1) scaleY(1);
+  }
+  50% {
+    transform: scaleX(0.62) scaleY(1.04);
+  }
+}
+
+@keyframes butterflyDriftA {
+  0% {
+    transform: translate(0px, 0px) rotate(-6deg);
+  }
+  25% {
+    transform: translate(48px, -28px) rotate(8deg);
+  }
+  50% {
+    transform: translate(96px, 8px) rotate(-4deg);
+  }
+  75% {
+    transform: translate(42px, 26px) rotate(-10deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(-6deg);
+  }
+}
+
+@keyframes butterflyDriftB {
+  0% {
+    transform: translate(0px, 0px) rotate(6deg);
+  }
+  33% {
+    transform: translate(-55px, -24px) rotate(-8deg);
+  }
+  66% {
+    transform: translate(-90px, 18px) rotate(5deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(6deg);
+  }
+}
+
+@keyframes butterflyDriftC {
+  0% {
+    transform: translate(0px, 0px) rotate(-4deg);
+  }
+  25% {
+    transform: translate(-35px, -42px) rotate(10deg);
+  }
+  50% {
+    transform: translate(32px, -68px) rotate(-8deg);
+  }
+  75% {
+    transform: translate(65px, -22px) rotate(6deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(-4deg);
+  }
+}
+
+@keyframes butterflyDriftD {
+  0% {
+    transform: translate(0px, 0px) rotate(5deg);
+  }
+  30% {
+    transform: translate(58px, 32px) rotate(-9deg);
+  }
+  60% {
+    transform: translate(-24px, 52px) rotate(8deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(5deg);
+  }
+}
+
+@keyframes candleFlicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1) rotate(-2deg);
+    opacity: 0.96;
+  }
+  50% {
+    transform: scaleY(1.12) scaleX(0.92) rotate(2deg);
+    opacity: 1;
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    transform: translateY(0px) scale(0.8);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-28px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkleBurst {
+  0% {
+    transform: scale(0.3) translateY(0px);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.35) translateY(-32px);
+    opacity: 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkleSoft 3.2s ease-in-out infinite;
+}
+
+.animate-flutter {
+  transform-origin: center;
+  animation: flutterWings 0.44s ease-in-out infinite;
+}
+
+.animate-butterfly-a {
+  animation: butterflyDriftA 13s ease-in-out infinite;
+}
+
+.animate-butterfly-b {
+  animation: butterflyDriftB 15s ease-in-out infinite;
+}
+
+.animate-butterfly-c {
+  animation: butterflyDriftC 17s ease-in-out infinite;
+}
+
+.animate-butterfly-d {
+  animation: butterflyDriftD 14s ease-in-out infinite;
+}
+
+.animate-candle-flame {
+  transform-origin: bottom center;
+  animation: candleFlicker 0.65s ease-in-out infinite;
+}
+
+.animate-smoke-rise {
+  animation: smokeRise 1.4s ease-out forwards;
+}
+
+.animate-sparkle-burst {
+  animation: sparkleBurst 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-gentle,
+  .animate-twinkle,
+  .animate-flutter,
+  .animate-butterfly-a,
+  .animate-butterfly-b,
+  .animate-candle-flame {
+    animation: none !important;
+  }
+}
